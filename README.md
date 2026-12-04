@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | NIRANJAN V| **Reg. No.:** |26018155 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 16/9/2026| **Batch / Section:** | |
 
 ---
 
